@@ -1,7 +1,4 @@
-Welcome to the my wiki!
-===
-
-About me
+Hi, there!
 ===
 
 Who are you?
