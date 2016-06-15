@@ -7,7 +7,7 @@ I am a Linux programmer.
 
 Which language do you like?
 ---
-I usually use C, C++, and bash. I also can make a Batch file for Microsoft Windows. I can write a Java programme, but my favourite language is C++.
+I usually use C, C++, and bash. I also can make a Batch file for Microsoft Windows. I can write a Java programme too, but my favourite language is C++.
 - C
 - C++
 - bash
