@@ -21,6 +21,7 @@ Which system do you use?
 - zsh
   - [agnoster.zsh-theme](https://gist.github.com/agnoster/3712874)
   - `bindkey -v`
+  - See my [.zshrc here](https://gist.github.com/kdzlvaids/bf2167d8eae0b3adf7e5462a74464521)
 - Vim
   - [Tomorrow Night Eighties](https://github.com/chriskempson/tomorrow-theme/blob/master/vim/colors/Tomorrow-Night-Eighties.vim) theme
   - See my [.vimrc here](https://gist.github.com/kdzlvaids/39fc82450842e6b973b5092002ad1f1b)
