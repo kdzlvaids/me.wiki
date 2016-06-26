@@ -3,15 +3,14 @@ Hi, there!
 
 Who are you?
 ---
-I am a Linux programmer.
+I am a student, learning a Software Engineering.
 
 Which language can you use?
 ---
-I usually use C, C++, and bash. I also can make a Batch file for Microsoft Windows. I can write a Java programme too, but my favourite language is C++.
 - C
 - C++
 - bash
-- Batch file
+- Batch file (Microsoft Windows)
 - Java
 
 Which system do you use?
