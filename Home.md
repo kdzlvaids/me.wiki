@@ -5,7 +5,7 @@ Who are you?
 ---
 I am a student, learning a Software Engineering.
 
-Which language can you use?
+What languages can you write?
 ---
 - C
 - C++
@@ -13,7 +13,7 @@ Which language can you use?
 - Batch file (Microsoft Windows)
 - Java
 
-Which system do you use?
+What is your System?
 ---
 - Debian GNU/Linux 8 (jessie)
 - Ubuntu 16.04 LTS
