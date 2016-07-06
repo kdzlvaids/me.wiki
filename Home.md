@@ -1,11 +1,11 @@
 Hi, there!
 ===
 
-Who are you?
+About me
 ---
 I am a student, learning a Software Engineering.
 
-What languages can you write?
+Language
 ---
 - C
 - C++
@@ -13,7 +13,7 @@ What languages can you write?
 - Batch file (Microsoft Windows)
 - Java
 
-What is your System?
+System
 ---
 - Debian GNU/Linux 8 (jessie)
 - Ubuntu 16.04 LTS
