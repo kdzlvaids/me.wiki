@@ -27,3 +27,4 @@ System
   - Here is my [.vimrc](https://gist.github.com/kdzlvaids/39fc82450842e6b973b5092002ad1f1b)
 - [Inconsolata-g](http://leonardo-m.livejournal.com/77079.html)
   - [Inconsolata-g for Powerline](https://github.com/powerline/fonts/tree/master/Inconsolata-g)
+- [My home (/etc/skel Directory)](https://github.com/kdzlvaids/skel)
