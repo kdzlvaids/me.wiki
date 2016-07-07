@@ -25,4 +25,4 @@ System
   - [Solarized Colorscheme for Vim](https://github.com/altercation/vim-colors-solarized)
 - Inconsolata-g
   - [Inconsolata-g for Powerline](https://github.com/powerline/fonts/tree/master/Inconsolata-g)
-- [My home (/etc/skel Directory)](https://github.com/kdzlvaids/skel)
+- [My home (/etc/skel directory)](https://github.com/kdzlvaids/skel)
